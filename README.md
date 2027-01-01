@@ -23,7 +23,7 @@ DHU ও Defect Control।
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-      <h1 class="title">Mind-Tool</h1>
+      <h1 class="title">good work</h1>
       <p id="currentTime"></p>
       <script src="script.js"></script>
   </body>
